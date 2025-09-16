@@ -1,0 +1,28 @@
+ body { font-family: 'Inter', sans-serif; }
+    .brand { font-family: 'Playfair Display', serif; }
+    .navbar { background: rgba(0,0,0,0.6); }
+    .navbar .nav-link { color: #fff !important; }
+    .navbar .nav-link:hover { color: #f4c542 !important; }
+
+    .parallax {
+      background-attachment: fixed;
+      background-position: center;
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+      position: relative;
+    }
+    .parallax::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .parallax .content { position: relative; z-index: 1; padding: 100px 20px; }
+
+    section { padding: 80px 0; }
+    .menu-card { border-radius: 15px; box-shadow: 0 6px 20px rgba(0,0,0,0.1); }
+    .price { color: #f4c542; font-weight: bold; }
+
+    footer { background: #111; color: #aaa; padding: 40px 0; text-align: center; }
+    footer a { color: #f4c542; text-decoration: none; }
